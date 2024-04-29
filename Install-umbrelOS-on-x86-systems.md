@@ -1,7 +1,5 @@
 > [!NOTE]
-> umbrelOS is specifically built for Umbrel Home. Support for other hardware configurations is best-effort and not guaranteed. Compatibility issues may arise due to the differences in hardware, drivers, and such.
->
-> For a seamless plug-and-play experience with official support, consider getting the [Umbrel Home](https://umbrel.com/umbrel-home).
+> umbrelOS is specifically built for [Umbrel Home](https://umbrel.com/umbrel-home). Support for other hardware configurations is best-effort and not guaranteed. Compatibility issues may arise due to the differences in hardware, drivers, and such.
 
 ---
 
