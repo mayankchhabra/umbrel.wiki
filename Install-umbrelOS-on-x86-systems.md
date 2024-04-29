@@ -1,8 +1,6 @@
 > [!NOTE]
 > umbrelOS is specifically built for [Umbrel Home](https://umbrel.com/umbrel-home). Support for other devices is best-effort and not guaranteed. Compatibility issues may arise due to the differences in hardware, drivers, and such.
 
----
-
 ## Minimum System Requirements
 
 - **CPU:** Dual-core 64-bit Intel or AMD processor. (Quad-core or higher recommended)
