@@ -59,14 +59,10 @@ There are two ways to install umbrelOS on your device, depending on whether you 
 #### Step 4: Install umbrelOS on Internal Storage
 - After the system boots (~5 minutes), it will present you with `umbrel login` on the screen.
 - Login with `umbrel` username and `umbrel` password.
-- Download the umbrelOS image by running:
-  ```bash
-  wget https://download.umbrel.com/umbrelos-amd64.img.xz
-  ```
 - Identify the correct internal storage (SSD/HDD) by running `lsblk`. Usually it is `/dev/nvme0n1` for NVMe SSDs, and `/dev/sda` for SATA SSDs and HDDs.
 - Flash the image to the internal storage:
   ```bash
-  xz --decompress --stdout umbrelos-amd64.img.xz | sudo dd of=/dev/nvme0n1 status=progress
+    curl -sL https://download.umbrel.com/release/1.1.1/umbrelos-amd64.img.xz | xz --decompress | sudo dd of=/dev/nvme0n1 bs=4M status=progress
   ```
   > Replace `/dev/nvme0n1` with the correct device identifier.
 
