@@ -24,7 +24,7 @@
 > If your device doesn't automatically boot from the USB stick, you might need to change the boot priority order in your its BIOS settings.
 
 #### Step 3: Install umbrelOS on internal storage
-- After the system boots (~5 minutes), it will present you with the following screen:
+- After the system boots up, it will present you with the following screen:
 ![](https://global.discourse-cdn.com/standard14/uploads/getumbrel/original/2X/c/ca5f7937fb4bafaf5b21305de9f46eece3ec545f.png)
 - Identify the correct internal storage device where you intend to install umbrelOS, and note its corresponding number. For instance, in the above screenshot, if we want to install it on the 'ATA' drive, which has a capacity of '238.5G', we'd type '1' (without the quotes) and press Enter.
 
