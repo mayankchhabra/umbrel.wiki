@@ -51,4 +51,4 @@
 
 ## Support
 
-For support or to share your experiences with others, please join our [community forum](https://community.umbrel.com) and [Discord server](http://discord.gg/efNtFzqtdx).
+To get support or share your experience with others, please join our [community forum](https://community.umbrel.com) and [Discord server](http://discord.gg/efNtFzqtdx).
