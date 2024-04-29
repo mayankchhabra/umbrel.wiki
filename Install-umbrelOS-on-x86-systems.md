@@ -3,7 +3,7 @@ umbrelOS for x86 systems is based on the same operating system image that is shi
 > [!NOTE]
 > While we strive to support a wide variety of hardware, testing on every possible configuration is beyond our scope. The following guide is provided on a best-effort basis and assumes a basic understanding of hardware and software operations, along with familiarity with Terminal for any troubleshooting.
 >
-> If you're interested in a seamless plug-and-play experience with official support, consider looking into the Umbrel Home.
+> If you're interested in a seamless plug-and-play experience with official support, consider looking into the [Umbrel Home](https://umbrel.com/umbrel-home).
 
 ---
 
