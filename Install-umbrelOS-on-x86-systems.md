@@ -1,7 +1,7 @@
 > [!NOTE]
-> While we strive to support a wide variety of hardware, testing on every possible configuration is beyond our scope. The following guide is provided on a best-effort basis and assumes a basic understanding of hardware and software operations, along with familiarity with Terminal for any troubleshooting.
+> umbrelOS is built for the Umbrel Home, and compatibility with other hardware configurations is provided on a best-effort basis without guaranteed support. This guide assumes you have a fundamental understanding of hardware and software operations, and are comfortable using the Terminal for troubleshooting.
 >
-> If you're interested in a seamless plug-and-play experience with official support, consider looking into the [Umbrel Home](https://umbrel.com/umbrel-home).
+> If you're interested in a seamless plug-and-play experience and official support, consider looking into the [Umbrel Home](https://umbrel.com/umbrel-home).
 
 ---
 
