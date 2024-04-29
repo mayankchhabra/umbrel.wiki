@@ -13,7 +13,7 @@
 
 ## How to install
 
-### Step 1: Prepare a bootable USB stick
+#### Step 1: Prepare a bootable USB stick
 - First, download umbrelOS 1.1 USB installer file [umbrelos-usb-installer-amd64.img.xz](https://download.umbrel.com/release/1.1.1/umbrelos-usb-installer-amd64.img.xz) on your computer.
 - Then download and install [Balena Etcher](https://www.balena.io/etcher/) on your computer.
 - Plug a USB stick (at least 32GB) into your computer. Ensure that it doesn't contain any important data as it will be formatted.
@@ -37,7 +37,7 @@
 - After the flashing process is complete, turn off the device by running:  `sudo poweroff`
 - Remove the USB stick, keyboard, and display.
 
-### Step 5: Boot up!
+#### Step 5: Boot up!
 
 - **Important:** Ensure that the USB stick is no longer connected to the device. Also, double-check that the Ethernet cable is connected between your device and the router.
 
