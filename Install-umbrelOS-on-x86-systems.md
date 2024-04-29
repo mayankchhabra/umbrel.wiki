@@ -30,7 +30,7 @@
 
 #### Step 4: Finalize installation
 
-- After the flashing process is complete, turn off the device by running:  `sudo poweroff`
+- After the flashing process is complete, turn off the device by pressing any key.
 - Remove the USB stick, keyboard, and display.
 
 #### Step 5: Boot up!
