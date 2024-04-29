@@ -11,71 +11,43 @@
 - **RAM:** 4GB. (8GB+ recommended)
 - **Storage:** 32GB. (Storage needs depend on your use case. For instance, running a Bitcoin node typically requires 1TB or more, while file/media storage needs can be estimated based on your cloud services usage.)
 
-## Pre-installation Checklist
-- Download the latest `umbrelos-amd64.img.xz` from our [GitHub releases](https://github.com/getumbrel/umbrel/releases) on your computer.
-- Download and install [Balena Etcher](https://www.balena.io/etcher/) on your computer.
+## How to install
 
-## How to Install
-There are two ways to install umbrelOS on your device, depending on whether you can physically access your device's internal SSD (or HDD):
+### Step 1: Prepare a bootable USB stick
+- First, download umbrelOS 1.1 USB installer file [umbrelos-usb-installer-amd64.img.xz](https://download.umbrel.com/release/1.1.1/umbrelos-usb-installer-amd64.img.xz) on your computer.
+- Then download and install [Balena Etcher](https://www.balena.io/etcher/) on your computer.
+- Plug a USB stick (at least 32GB) into your computer. Ensure that it doesn't contain any important data as it will be formatted.
+- Use Balena Etcher to flash the `umbrelos-usb-installer-amd64.img.xz` file to the USB stick.
+![](https://global.discourse-cdn.com/standard14/uploads/getumbrel/optimized/2X/2/2c35e1c62f8113490a6efd198074b010bd3e840d_2_1380x894.png)
 
-<details>
-  <summary><b>1. Installing directly on the internal SSD</b></summary>
- 
-  #### Step 1: Prepare the SSD
-- Remove the internal SSD from your device and connect it to your computer using a USB-to-SATA or USB-to-NVMe adapter.
-
-#### Step 2: Flash umbrelOS
-- Open Balena Etcher.
-- Select the downloaded `umbrelos-amd64.img.xz` file and the connected SSD as the target.
-- Start the flashing process. This will erase all existing data on the SSD.
-
-#### Step 3: Reinstall the SSD
-- Once the flash is complete, safely eject the SSD from your computer and reinstall it in your device.
-
-#### Step 4: Boot Your Device
-- Plug an Ethernet cable into your device and connect it to your internet router, then turn on the device.
-
-#### Step 5: Accessing umbrelOS
-- The first boot will take ~5 minutes. After booting up, you can access umbrelOS by navigating to `http://umbrel.local` on any device connected to the same network.
-</details>
-<details>
-  <summary><b>2. Installing via a USB stick if the internal SSD cannot be accessed directly</b></summary>
-
-  #### Step 1: Prepare a USB Stick
-- Plug a USB stick (at least 64GB) into your computer. Ensure that it doesn't contain any important data as it will be formatted.
-
-#### Step 2: Flash umbrelOS to USB Stick
-- Use Balena Etcher to flash the `umbrelos-amd64.img.xz` file to the USB stick.
-
-#### Step 3: Boot from USB Stick
+#### Step 2: Boot from USB stick
 - Remove the USB stick from your computer, and insert it into your device.
 - Connect a display and keyboard to your device (for desktops or NUCs/Mini PCs). 
 - Plug an Ethernet cable into your device and connect it to your internet router.
 - Turn on the device. It should automatically boot from the USB stick.
-> Note: if it doesn't automatically boot from the USB stick, you might need to change the boot priority order in your device's BIOS settings.
+> If your device doesn't automatically boot from the USB stick, you might need to change the boot priority order in your its BIOS settings.
 
-#### Step 4: Install umbrelOS on Internal Storage
-- After the system boots (~5 minutes), it will present you with `umbrel login` on the screen.
-- Login with `umbrel` username and `umbrel` password.
-- Identify the correct internal storage (SSD/HDD) by running `lsblk`. Usually it is `/dev/nvme0n1` for NVMe SSDs, and `/dev/sda` for SATA SSDs and HDDs.
-- Flash the image to the internal storage:
-  ```bash
-    curl -sL https://download.umbrel.com/release/1.1.1/umbrelos-amd64.img.xz | xz --decompress | sudo dd of=/dev/nvme0n1 bs=4M status=progress
-  ```
-  > Replace `/dev/nvme0n1` with the correct device identifier.
+#### Step 3: Install umbrelOS on internal storage
+- After the system boots (~5 minutes), it will present you with the following screen:
+![](https://global.discourse-cdn.com/standard14/uploads/getumbrel/original/2X/c/ca5f7937fb4bafaf5b21305de9f46eece3ec545f.png)
+- Identify the correct internal storage device where you intend to install umbrelOS, and note its corresponding number. For instance, in the above screenshot, we wanted to install it on the 'ATA' drive, which has a capacity of '238.5G'. So, we type '1' (without the quotes) and pressed Enter.
 
-#### Step 5: Finalize Installation
-- After the flashing process is complete, run `sudo poweroff` to turn off the device.
-- Remove the USB stick, keyboard, and display. 
-- Make sure the Ethernet cable is still attached, then turn on the device.
+#### Step 4: Finalize installation
 
-#### Step 6: Accessing umbrelOS
+- After the flashing process is complete, turn off the device by running:  `sudo poweroff`
+- Remove the USB stick, keyboard, and display.
+
+### Step 5: Boot up!
+
+- **Important:** Ensure that the USB stick is no longer connected to the device. Also, double-check that the Ethernet cable is connected between your device and the router.
+
+- Turn on your device.
+
 - The first boot will take ~5 minutes. After booting up, you can access umbrelOS by navigating to `http://umbrel.local` on any device connected to the same network.
-</details>
+`<image>`
 
-## Troubleshooting
-
-If you cannot access `http://umbrel.local`, and you are using a Windows computer, try accessing `http://umbrel`. Alternatively, use your router's admin dashboard or a network scanning tool like 'Fing' to find your device's IP address on your local network. If needed, you can connect a display and a keyboard to your device, log in, and run `hostname -I` to find its IP address. Then, enter this IP address directly into a web browser to access umbrelOS.
+> [!TIP]
+> If you cannot access `http://umbrel.local`, and you are using a Windows computer, try accessing `http://umbrel`. Alternatively, use your router's admin dashboard or a network scanning tool like 'Fing' to find your device's IP address on your local network. If needed, you can connect a display and a keyboard to your device, log in, and run `hostname -I` to find its IP address. Then, enter this IP address directly into a web browser to access umbrelOS.
 
 ## Support
 
