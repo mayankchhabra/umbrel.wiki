@@ -1,5 +1,3 @@
-# How to install umbrelOS on x86 systems
-
 umbrelOS for x86 systems is based on the same operating system image that is shipped on the Umbrel Home, optimized for a wider range of hardware configurations. 
 
 > [!NOTE]
