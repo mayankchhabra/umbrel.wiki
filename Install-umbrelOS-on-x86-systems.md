@@ -12,7 +12,7 @@
 #### Step 1: Prepare a bootable USB stick
 - Download umbrelOS 1.1 USB installer [umbrelos-amd64-usb-installer.img.xz](https://download.umbrel.com/release/1.1.1/umbrelos-amd64-usb-installer.img.xz) on your computer.
 - Download and install [Balena Etcher](https://www.balena.io/etcher/) on your computer.
-- Plug a USB stick (at least 32GB) into your computer. Ensure that it doesn't contain any important data as it will be formatted.
+- Plug a USB stick (at least 4GB) into your computer. Ensure that it doesn't contain any important data as it will be formatted.
 - Use Balena Etcher to flash the `umbrelos-amd64-usb-installer.img.xz` file to the USB stick.
 ![](https://global.discourse-cdn.com/standard14/uploads/getumbrel/optimized/2X/2/2c35e1c62f8113490a6efd198074b010bd3e840d_2_1380x894.png)
 
